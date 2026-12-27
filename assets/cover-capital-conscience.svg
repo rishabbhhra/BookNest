@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 420" width="300" height="420" role="img" aria-label="CAPITAL &amp; CONSCIENCE by Siddharth Joshi">
+  <rect width="300" height="420" fill="#E8E0D4"/>
+  <rect x="0" y="0" width="12" height="420" fill="#23201E" opacity="0.12"/>
+  <rect x="18" y="18" width="264" height="384" fill="none" stroke="#23201E" stroke-width="0.8" opacity="0.22"/>
+  <text x="36" y="48" font-family="system-ui, -apple-system, sans-serif" font-size="10" font-weight="600" fill="#4A3E35" letter-spacing="2.2">BUSINESS</text>
+  <text x="36" y="92" font-family="Georgia, serif" font-size="23" font-weight="700" fill="#23201E" letter-spacing="0.6">CAPITAL &amp;</text>
+<text x="36" y="122" font-family="Georgia, serif" font-size="23" font-weight="700" fill="#23201E" letter-spacing="0.6">CONSCIENCE</text>
+
+  <polygon points="150,195 215,255 150,315 85,255" fill="none" stroke="#4A3E35" stroke-width="2"/><polygon points="150,215 195,255 150,295 105,255" fill="#4A3E35" opacity="0.2"/>
+  <line x1="36" y1="352" x2="264" y2="352" stroke="#23201E" stroke-width="0.8" opacity="0.25"/>
+  <text x="36" y="376" font-family="system-ui, -apple-system, sans-serif" font-size="13" font-weight="500" fill="#23201E" opacity="0.88">Siddharth Joshi</text>
+  <text x="264" y="376" text-anchor="end" font-family="Georgia, serif" font-size="10" font-style="italic" fill="#23201E" opacity="0.5">BookNest</text>
+</svg>

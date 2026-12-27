@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 420" width="300" height="420" role="img" aria-label="CLEAN ARCHITECTURE IN PRACTICE by Arjun Deshmukh">
+  <rect width="300" height="420" fill="#23201E"/>
+  <rect x="0" y="0" width="12" height="420" fill="#FAF7F2" opacity="0.12"/>
+  <rect x="18" y="18" width="264" height="384" fill="none" stroke="#FAF7F2" stroke-width="0.8" opacity="0.22"/>
+  <text x="36" y="48" font-family="system-ui, -apple-system, sans-serif" font-size="10" font-weight="600" fill="#C97B59" letter-spacing="2.2">TECHNOLOGY</text>
+  <text x="36" y="92" font-family="Georgia, serif" font-size="23" font-weight="700" fill="#FAF7F2" letter-spacing="0.6">CLEAN</text>
+<text x="36" y="122" font-family="Georgia, serif" font-size="23" font-weight="700" fill="#FAF7F2" letter-spacing="0.6">ARCHITECTURE</text>
+<text x="36" y="152" font-family="Georgia, serif" font-size="23" font-weight="700" fill="#FAF7F2" letter-spacing="0.6">IN PRACTICE</text>
+
+  <line x1="60" y1="190" x2="60" y2="310" stroke="#C97B59" stroke-width="1.2" opacity="0.55"/><line x1="96" y1="190" x2="96" y2="310" stroke="#C97B59" stroke-width="1.2" opacity="0.55"/><line x1="132" y1="190" x2="132" y2="310" stroke="#C97B59" stroke-width="1.2" opacity="0.55"/><line x1="168" y1="190" x2="168" y2="310" stroke="#C97B59" stroke-width="1.2" opacity="0.55"/><line x1="204" y1="190" x2="204" y2="310" stroke="#C97B59" stroke-width="1.2" opacity="0.55"/><line x1="240" y1="190" x2="240" y2="310" stroke="#C97B59" stroke-width="1.2" opacity="0.55"/><line x1="60" y1="190" x2="240" y2="190" stroke="#C97B59" stroke-width="1.2" opacity="0.55"/><line x1="60" y1="214" x2="240" y2="214" stroke="#C97B59" stroke-width="1.2" opacity="0.55"/><line x1="60" y1="238" x2="240" y2="238" stroke="#C97B59" stroke-width="1.2" opacity="0.55"/><line x1="60" y1="262" x2="240" y2="262" stroke="#C97B59" stroke-width="1.2" opacity="0.55"/><line x1="60" y1="286" x2="240" y2="286" stroke="#C97B59" stroke-width="1.2" opacity="0.55"/><line x1="60" y1="310" x2="240" y2="310" stroke="#C97B59" stroke-width="1.2" opacity="0.55"/><rect x="96" y="214" width="108" height="72" fill="none" stroke="#FAF7F2" stroke-width="1.5"/>
+  <line x1="36" y1="352" x2="264" y2="352" stroke="#FAF7F2" stroke-width="0.8" opacity="0.25"/>
+  <text x="36" y="376" font-family="system-ui, -apple-system, sans-serif" font-size="13" font-weight="500" fill="#FAF7F2" opacity="0.88">Arjun Deshmukh</text>
+  <text x="264" y="376" text-anchor="end" font-family="Georgia, serif" font-size="10" font-style="italic" fill="#FAF7F2" opacity="0.5">BookNest</text>
+</svg>

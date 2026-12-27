@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 420" width="300" height="420" role="img" aria-label="THE SILENT ARCHIVE by Devika Menon">
+  <rect width="300" height="420" fill="#292725"/>
+  <rect x="0" y="0" width="12" height="420" fill="#F5EFE6" opacity="0.12"/>
+  <rect x="18" y="18" width="264" height="384" fill="none" stroke="#F5EFE6" stroke-width="0.8" opacity="0.22"/>
+  <text x="36" y="48" font-family="system-ui, -apple-system, sans-serif" font-size="10" font-weight="600" fill="#C46D4B" letter-spacing="2.2">MYSTERY</text>
+  <text x="36" y="92" font-family="Georgia, serif" font-size="23" font-weight="700" fill="#F5EFE6" letter-spacing="0.6">THE SILENT</text>
+<text x="36" y="122" font-family="Georgia, serif" font-size="23" font-weight="700" fill="#F5EFE6" letter-spacing="0.6">ARCHIVE</text>
+
+  <path d="M95 310 L95 245 A55 55 0 0 1 205 245 L205 310" fill="none" stroke="#C46D4B" stroke-width="2.2"/><path d="M115 310 L115 250 A35 35 0 0 1 185 250 L185 310" fill="none" stroke="#F5EFE6" stroke-width="1" opacity="0.45"/>
+  <line x1="36" y1="352" x2="264" y2="352" stroke="#F5EFE6" stroke-width="0.8" opacity="0.25"/>
+  <text x="36" y="376" font-family="system-ui, -apple-system, sans-serif" font-size="13" font-weight="500" fill="#F5EFE6" opacity="0.88">Devika Menon</text>
+  <text x="264" y="376" text-anchor="end" font-family="Georgia, serif" font-size="10" font-style="italic" fill="#F5EFE6" opacity="0.5">BookNest</text>
+</svg>

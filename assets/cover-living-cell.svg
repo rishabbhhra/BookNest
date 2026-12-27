@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 420" width="300" height="420" role="img" aria-label="THE LIVING CELL by Prof. R. Venkatesh">
+  <rect width="300" height="420" fill="#26302B"/>
+  <rect x="0" y="0" width="12" height="420" fill="#FAF7F2" opacity="0.12"/>
+  <rect x="18" y="18" width="264" height="384" fill="none" stroke="#FAF7F2" stroke-width="0.8" opacity="0.22"/>
+  <text x="36" y="48" font-family="system-ui, -apple-system, sans-serif" font-size="10" font-weight="600" fill="#C98A63" letter-spacing="2.2">SCIENCE</text>
+  <text x="36" y="92" font-family="Georgia, serif" font-size="23" font-weight="700" fill="#FAF7F2" letter-spacing="0.6">THE</text>
+<text x="36" y="122" font-family="Georgia, serif" font-size="23" font-weight="700" fill="#FAF7F2" letter-spacing="0.6">LIVING</text>
+<text x="36" y="152" font-family="Georgia, serif" font-size="23" font-weight="700" fill="#FAF7F2" letter-spacing="0.6">CELL</text>
+
+  <circle cx="135" cy="250" r="42" fill="none" stroke="#C98A63" stroke-width="2"/><circle cx="172" cy="265" r="34" fill="none" stroke="#FAF7F2" stroke-width="1.2" opacity="0.5"/><circle cx="135" cy="250" r="10" fill="#C98A63"/>
+  <line x1="36" y1="352" x2="264" y2="352" stroke="#FAF7F2" stroke-width="0.8" opacity="0.25"/>
+  <text x="36" y="376" font-family="system-ui, -apple-system, sans-serif" font-size="13" font-weight="500" fill="#FAF7F2" opacity="0.88">Prof. R. Venkatesh</text>
+  <text x="264" y="376" text-anchor="end" font-family="Georgia, serif" font-size="10" font-style="italic" fill="#FAF7F2" opacity="0.5">BookNest</text>
+</svg>

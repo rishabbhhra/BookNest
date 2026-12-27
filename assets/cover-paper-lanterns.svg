@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 420" width="300" height="420" role="img" aria-label="THE PAPER LANTERNS by Meera Krishnan">
+  <rect width="300" height="420" fill="#F4ECE1"/>
+  <rect x="0" y="0" width="12" height="420" fill="#23201E" opacity="0.12"/>
+  <rect x="18" y="18" width="264" height="384" fill="none" stroke="#23201E" stroke-width="0.8" opacity="0.22"/>
+  <text x="36" y="48" font-family="system-ui, -apple-system, sans-serif" font-size="10" font-weight="600" fill="#B85D3B" letter-spacing="2.2">FICTION</text>
+  <text x="36" y="92" font-family="Georgia, serif" font-size="23" font-weight="700" fill="#23201E" letter-spacing="0.6">THE PAPER</text>
+<text x="36" y="122" font-family="Georgia, serif" font-size="23" font-weight="700" fill="#23201E" letter-spacing="0.6">LANTERNS</text>
+
+  <circle cx="150" cy="250" r="58" fill="#B85D3B" opacity="0.88"/><circle cx="150" cy="250" r="74" fill="none" stroke="#23201E" stroke-width="1" opacity="0.35"/>
+  <line x1="36" y1="352" x2="264" y2="352" stroke="#23201E" stroke-width="0.8" opacity="0.25"/>
+  <text x="36" y="376" font-family="system-ui, -apple-system, sans-serif" font-size="13" font-weight="500" fill="#23201E" opacity="0.88">Meera Krishnan</text>
+  <text x="264" y="376" text-anchor="end" font-family="Georgia, serif" font-size="10" font-style="italic" fill="#23201E" opacity="0.5">BookNest</text>
+</svg>

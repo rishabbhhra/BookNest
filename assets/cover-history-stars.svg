@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 420" width="300" height="420" role="img" aria-label="A BRIEF HISTORY OF STARS by Dr. Kavita Nair">
+  <rect width="300" height="420" fill="#1F2428"/>
+  <rect x="0" y="0" width="12" height="420" fill="#FBF8F3" opacity="0.12"/>
+  <rect x="18" y="18" width="264" height="384" fill="none" stroke="#FBF8F3" stroke-width="0.8" opacity="0.22"/>
+  <text x="36" y="48" font-family="system-ui, -apple-system, sans-serif" font-size="10" font-weight="600" fill="#D49B72" letter-spacing="2.2">SCIENCE</text>
+  <text x="36" y="92" font-family="Georgia, serif" font-size="23" font-weight="700" fill="#FBF8F3" letter-spacing="0.6">A BRIEF</text>
+<text x="36" y="122" font-family="Georgia, serif" font-size="23" font-weight="700" fill="#FBF8F3" letter-spacing="0.6">HISTORY</text>
+<text x="36" y="152" font-family="Georgia, serif" font-size="23" font-weight="700" fill="#FBF8F3" letter-spacing="0.6">OF STARS</text>
+
+  <ellipse cx="150" cy="255" rx="85" ry="32" transform="rotate(-18 150 255)" fill="none" stroke="#D49B72" stroke-width="1.4"/><ellipse cx="150" cy="255" rx="55" ry="20" transform="rotate(22 150 255)" fill="none" stroke="#FBF8F3" stroke-width="1" opacity="0.5"/><circle cx="150" cy="255" r="10" fill="#D49B72"/><circle cx="218" cy="232" r="4" fill="#FBF8F3"/>
+  <line x1="36" y1="352" x2="264" y2="352" stroke="#FBF8F3" stroke-width="0.8" opacity="0.25"/>
+  <text x="36" y="376" font-family="system-ui, -apple-system, sans-serif" font-size="13" font-weight="500" fill="#FBF8F3" opacity="0.88">Dr. Kavita Nair</text>
+  <text x="264" y="376" text-anchor="end" font-family="Georgia, serif" font-size="10" font-style="italic" fill="#FBF8F3" opacity="0.5">BookNest</text>
+</svg>

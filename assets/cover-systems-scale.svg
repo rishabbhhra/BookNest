@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 420" width="300" height="420" role="img" aria-label="SYSTEMS THAT SCALE by Priya Subramanian">
+  <rect width="300" height="420" fill="#F6F1E9"/>
+  <rect x="0" y="0" width="12" height="420" fill="#23201E" opacity="0.12"/>
+  <rect x="18" y="18" width="264" height="384" fill="none" stroke="#23201E" stroke-width="0.8" opacity="0.22"/>
+  <text x="36" y="48" font-family="system-ui, -apple-system, sans-serif" font-size="10" font-weight="600" fill="#B85D3B" letter-spacing="2.2">TECHNOLOGY</text>
+  <text x="36" y="92" font-family="Georgia, serif" font-size="23" font-weight="700" fill="#23201E" letter-spacing="0.6">SYSTEMS</text>
+<text x="36" y="122" font-family="Georgia, serif" font-size="23" font-weight="700" fill="#23201E" letter-spacing="0.6">THAT</text>
+<text x="36" y="152" font-family="Georgia, serif" font-size="23" font-weight="700" fill="#23201E" letter-spacing="0.6">SCALE</text>
+
+  <line x1="80" y1="225" x2="150" y2="260" stroke="#23201E" stroke-width="1.2" opacity="0.4"/><line x1="220" y1="225" x2="150" y2="260" stroke="#23201E" stroke-width="1.2" opacity="0.4"/><line x1="150" y1="260" x2="150" y2="310" stroke="#23201E" stroke-width="1.2" opacity="0.4"/><circle cx="80" cy="225" r="12" fill="#B85D3B"/><circle cx="220" cy="225" r="12" fill="#B85D3B"/><circle cx="150" cy="260" r="16" fill="#23201E"/><circle cx="150" cy="310" r="10" fill="#B85D3B"/>
+  <line x1="36" y1="352" x2="264" y2="352" stroke="#23201E" stroke-width="0.8" opacity="0.25"/>
+  <text x="36" y="376" font-family="system-ui, -apple-system, sans-serif" font-size="13" font-weight="500" fill="#23201E" opacity="0.88">Priya Subramanian</text>
+  <text x="264" y="376" text-anchor="end" font-family="Georgia, serif" font-size="10" font-style="italic" fill="#23201E" opacity="0.5">BookNest</text>
+</svg>

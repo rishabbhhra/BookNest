@@ -1,0 +1,576 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="BookNest – Online Bookstore. Find Your Next Chapter with curated fiction, technology, business, self-help, science, and mystery books.">
+  <title>BookNest – Online Bookstore | Find Your Next Chapter</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#home" class="brand-logo" aria-label="BookNest Home">
+        <svg class="brand-icon" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"></path>
+          <path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"></path>
+          <line x1="9" y1="7" x2="16" y2="7"></line>
+          <line x1="9" y1="11" x2="14" y2="11"></line>
+        </svg>
+        <span class="brand-text">
+          <span class="brand-name">BookNest</span>
+          <span class="brand-tagline">Find Your Next Chapter.</span>
+        </span>
+      </a>
+
+      <nav id="primary-nav" class="primary-nav" aria-label="Primary Navigation">
+        <ul class="nav-list">
+          <li><a href="#home" class="nav-link">Home</a></li>
+          <li><a href="#bestsellers" class="nav-link">Shop</a></li>
+          <li><a href="#categories" class="nav-link">Categories</a></li>
+          <li><a href="#bestsellers" class="nav-link">Bestsellers</a></li>
+          <li><a href="#about" class="nav-link">About Us</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+        <button type="button" id="cart-toggle" class="cart-button" aria-label="Open shopping cart" aria-controls="cart-drawer" aria-expanded="false">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"></path>
+            <line x1="3" y1="6" x2="21" y2="6"></line>
+            <path d="M16 10a4 4 0 0 1-8 0"></path>
+          </svg>
+          <span class="cart-label">Cart</span>
+          <span id="cart-count" class="cart-count">0</span>
+        </button>
+
+        <button type="button" id="mobile-menu-toggle" class="mobile-menu-button" aria-label="Toggle navigation menu" aria-controls="primary-nav" aria-expanded="false">
+          <span class="menu-bar"></span>
+          <span class="menu-bar"></span>
+          <span class="menu-bar"></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- Hero Section -->
+    <section id="home" class="hero" aria-labelledby="hero-heading">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <p class="hero-promo">Discover your next favourite read.</p>
+          <h1 id="hero-heading" class="hero-title">Stories Worth Getting Lost In.</h1>
+          <p class="hero-description">
+            Welcome to BookNest — an independent online bookstore curating literary fiction, thoughtful non-fiction, and essential technical guides. Find Your Next Chapter with editions chosen for curious minds.
+          </p>
+          <div class="hero-actions">
+            <a href="#bestsellers" class="btn btn-primary">Explore Books</a>
+            <a href="#categories" class="btn btn-secondary">Browse Categories</a>
+          </div>
+        </div>
+
+        <figure class="hero-visual">
+          <img src="assets/hero-bookstore.jpg" alt="Warm sunlit shelves of an independent bookstore lined with curated hardcover and paperback books" width="760" height="560">
+          <figcaption class="visually-hidden">Curated bookshelves at BookNest</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- Categories Section -->
+    <section id="categories" class="categories section-block" aria-labelledby="categories-heading">
+      <div class="container">
+        <header class="section-header">
+          <p class="section-eyebrow">Curated Shelves</p>
+          <h2 id="categories-heading" class="section-title">Browse by Category</h2>
+          <p class="section-subtitle">Select a shelf below to filter our featured collection.</p>
+        </header>
+
+        <ul class="category-grid">
+          <li>
+            <article class="category-card">
+              <h3 class="category-name">Fiction</h3>
+              <p class="category-desc">Contemporary novels, literary classics, and unforgettable storytelling.</p>
+              <button type="button" class="category-filter-btn" data-category="Fiction">Explore Fiction &rarr;</button>
+            </article>
+          </li>
+          <li>
+            <article class="category-card">
+              <h3 class="category-name">Technology &amp; Programming</h3>
+              <p class="category-desc">Software architecture, systems design, and timeless engineering craft.</p>
+              <button type="button" class="category-filter-btn" data-category="Technology & Programming">Explore Tech &rarr;</button>
+            </article>
+          </li>
+          <li>
+            <article class="category-card">
+              <h3 class="category-name">Business &amp; Finance</h3>
+              <p class="category-desc">Long-term thinking, leadership, economics, and ethical enterprise.</p>
+              <button type="button" class="category-filter-btn" data-category="Business & Finance">Explore Business &rarr;</button>
+            </article>
+          </li>
+          <li>
+            <article class="category-card">
+              <h3 class="category-name">Self-Help</h3>
+              <p class="category-desc">Mindful habits, deep focus, and practical philosophy for daily life.</p>
+              <button type="button" class="category-filter-btn" data-category="Self-Help">Explore Self-Help &rarr;</button>
+            </article>
+          </li>
+          <li>
+            <article class="category-card">
+              <h3 class="category-name">Science &amp; Education</h3>
+              <p class="category-desc">Astronomy, biology, and accessible explorations of the natural world.</p>
+              <button type="button" class="category-filter-btn" data-category="Science & Education">Explore Science &rarr;</button>
+            </article>
+          </li>
+          <li>
+            <article class="category-card">
+              <h3 class="category-name">Mystery &amp; Thriller</h3>
+              <p class="category-desc">Atmospheric whodunits, locked-room puzzles, and gripping suspense.</p>
+              <button type="button" class="category-filter-btn" data-category="Mystery & Thriller">Explore Mystery &rarr;</button>
+            </article>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- Featured Books / Bestsellers Section -->
+    <section id="bestsellers" class="catalog section-block" aria-labelledby="bestsellers-heading">
+      <div class="container">
+        <header class="section-header catalog-header">
+          <div>
+            <p class="section-eyebrow">Reader Favourites</p>
+            <h2 id="bestsellers-heading" class="section-title">Featured Books &amp; Bestsellers</h2>
+          </div>
+          <div class="filter-status" aria-live="polite">
+            <span id="active-filter-label">Showing: All Categories</span>
+            <button type="button" id="reset-filter-btn" class="btn-link" hidden>Show All</button>
+          </div>
+        </header>
+
+        <div id="bestsellers-grid" class="book-grid">
+          <article class="book-card" data-id="1" data-category="Fiction">
+            <figure class="book-cover">
+              <img src="assets/cover-paper-lanterns.svg" alt="Book cover of The Paper Lanterns by Meera Krishnan" width="300" height="420">
+              <span class="discount-badge">25% OFF</span>
+            </figure>
+            <div class="book-info">
+              <p class="book-category">Fiction</p>
+              <h3 class="book-title">The Paper Lanterns</h3>
+              <p class="book-author">Meera Krishnan</p>
+              <p class="book-price">
+                <span class="current-price">₹449</span>
+                <del class="original-price">₹599</del>
+              </p>
+              <div class="book-actions">
+                <button type="button" class="btn btn-outline btn-details" data-id="1">Details</button>
+                <button type="button" class="btn btn-primary btn-add-cart" data-id="1">Add to Cart</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="book-card" data-id="2" data-category="Technology & Programming">
+            <figure class="book-cover">
+              <img src="assets/cover-clean-architecture.svg" alt="Book cover of Clean Architecture in Practice by Arjun Deshmukh" width="300" height="420">
+              <span class="discount-badge">20% OFF</span>
+            </figure>
+            <div class="book-info">
+              <p class="book-category">Technology &amp; Programming</p>
+              <h3 class="book-title">Clean Architecture in Practice</h3>
+              <p class="book-author">Arjun Deshmukh</p>
+              <p class="book-price">
+                <span class="current-price">₹799</span>
+                <del class="original-price">₹999</del>
+              </p>
+              <div class="book-actions">
+                <button type="button" class="btn btn-outline btn-details" data-id="2">Details</button>
+                <button type="button" class="btn btn-primary btn-add-cart" data-id="2">Add to Cart</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="book-card" data-id="3" data-category="Business & Finance">
+            <figure class="book-cover">
+              <img src="assets/cover-compounding-mind.svg" alt="Book cover of The Compounding Mind by Vikramaditya Rao" width="300" height="420">
+              <span class="discount-badge">21% OFF</span>
+            </figure>
+            <div class="book-info">
+              <p class="book-category">Business &amp; Finance</p>
+              <h3 class="book-title">The Compounding Mind</h3>
+              <p class="book-author">Vikramaditya Rao</p>
+              <p class="book-price">
+                <span class="current-price">₹549</span>
+                <del class="original-price">₹699</del>
+              </p>
+              <div class="book-actions">
+                <button type="button" class="btn btn-outline btn-details" data-id="3">Details</button>
+                <button type="button" class="btn btn-primary btn-add-cart" data-id="3">Add to Cart</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="book-card" data-id="4" data-category="Self-Help">
+            <figure class="book-cover">
+              <img src="assets/cover-stillness-dawn.svg" alt="Book cover of Stillness Before Dawn by Ananya Sen" width="300" height="420">
+              <span class="discount-badge">22% OFF</span>
+            </figure>
+            <div class="book-info">
+              <p class="book-category">Self-Help</p>
+              <h3 class="book-title">Stillness Before Dawn</h3>
+              <p class="book-author">Ananya Sen</p>
+              <p class="book-price">
+                <span class="current-price">₹349</span>
+                <del class="original-price">₹450</del>
+              </p>
+              <div class="book-actions">
+                <button type="button" class="btn btn-outline btn-details" data-id="4">Details</button>
+                <button type="button" class="btn btn-primary btn-add-cart" data-id="4">Add to Cart</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="book-card" data-id="5" data-category="Science & Education">
+            <figure class="book-cover">
+              <img src="assets/cover-history-stars.svg" alt="Book cover of A Brief History of Stars by Dr. Kavita Nair" width="300" height="420">
+              <span class="discount-badge">21% OFF</span>
+            </figure>
+            <div class="book-info">
+              <p class="book-category">Science &amp; Education</p>
+              <h3 class="book-title">A Brief History of Stars</h3>
+              <p class="book-author">Dr. Kavita Nair</p>
+              <p class="book-price">
+                <span class="current-price">₹629</span>
+                <del class="original-price">₹799</del>
+              </p>
+              <div class="book-actions">
+                <button type="button" class="btn btn-outline btn-details" data-id="5">Details</button>
+                <button type="button" class="btn btn-primary btn-add-cart" data-id="5">Add to Cart</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="book-card" data-id="6" data-category="Mystery & Thriller">
+            <figure class="book-cover">
+              <img src="assets/cover-midnight-ledger.svg" alt="Book cover of The Midnight Ledger by Rohan Kulkarni" width="300" height="420">
+              <span class="discount-badge">20% OFF</span>
+            </figure>
+            <div class="book-info">
+              <p class="book-category">Mystery &amp; Thriller</p>
+              <h3 class="book-title">The Midnight Ledger</h3>
+              <p class="book-author">Rohan Kulkarni</p>
+              <p class="book-price">
+                <span class="current-price">₹399</span>
+                <del class="original-price">₹499</del>
+              </p>
+              <div class="book-actions">
+                <button type="button" class="btn btn-outline btn-details" data-id="6">Details</button>
+                <button type="button" class="btn btn-primary btn-add-cart" data-id="6">Add to Cart</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="book-card" data-id="7" data-category="Fiction">
+            <figure class="book-cover">
+              <img src="assets/cover-letters-shimla.svg" alt="Book cover of Letters from Shimla by Ruskin Chatterjee" width="300" height="420">
+            </figure>
+            <div class="book-info">
+              <p class="book-category">Fiction</p>
+              <h3 class="book-title">Letters from Shimla</h3>
+              <p class="book-author">Ruskin Chatterjee</p>
+              <p class="book-price">
+                <span class="current-price">₹379</span>
+              </p>
+              <div class="book-actions">
+                <button type="button" class="btn btn-outline btn-details" data-id="7">Details</button>
+                <button type="button" class="btn btn-primary btn-add-cart" data-id="7">Add to Cart</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="book-card" data-id="8" data-category="Technology & Programming">
+            <figure class="book-cover">
+              <img src="assets/cover-systems-scale.svg" alt="Book cover of Systems That Scale by Priya Subramanian" width="300" height="420">
+              <span class="discount-badge">23% OFF</span>
+            </figure>
+            <div class="book-info">
+              <p class="book-category">Technology &amp; Programming</p>
+              <h3 class="book-title">Systems That Scale</h3>
+              <p class="book-author">Priya Subramanian</p>
+              <p class="book-price">
+                <span class="current-price">₹849</span>
+                <del class="original-price">₹1,099</del>
+              </p>
+              <div class="book-actions">
+                <button type="button" class="btn btn-outline btn-details" data-id="8">Details</button>
+                <button type="button" class="btn btn-primary btn-add-cart" data-id="8">Add to Cart</button>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- New Arrivals Section -->
+    <section id="new-arrivals" class="catalog new-arrivals section-block" aria-labelledby="arrivals-heading">
+      <div class="container">
+        <header class="section-header">
+          <p class="section-eyebrow">Fresh on the Shelf</p>
+          <h2 id="arrivals-heading" class="section-title">New Arrivals</h2>
+          <p class="section-subtitle">Recently added titles across mystery, business, science, and personal growth.</p>
+        </header>
+
+        <div class="book-grid">
+          <article class="book-card" data-id="9" data-category="Mystery & Thriller">
+            <figure class="book-cover">
+              <img src="assets/cover-silent-archive.svg" alt="Book cover of The Silent Archive by Devika Menon" width="300" height="420">
+              <span class="discount-badge">14% OFF</span>
+            </figure>
+            <div class="book-info">
+              <p class="book-category">Mystery &amp; Thriller</p>
+              <h3 class="book-title">The Silent Archive</h3>
+              <p class="book-author">Devika Menon</p>
+              <p class="book-price">
+                <span class="current-price">₹429</span>
+                <del class="original-price">₹499</del>
+              </p>
+              <div class="book-actions">
+                <button type="button" class="btn btn-outline btn-details" data-id="9">Details</button>
+                <button type="button" class="btn btn-primary btn-add-cart" data-id="9">Add to Cart</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="book-card" data-id="10" data-category="Business & Finance">
+            <figure class="book-cover">
+              <img src="assets/cover-capital-conscience.svg" alt="Book cover of Capital and Conscience by Siddharth Joshi" width="300" height="420">
+            </figure>
+            <div class="book-info">
+              <p class="book-category">Business &amp; Finance</p>
+              <h3 class="book-title">Capital &amp; Conscience</h3>
+              <p class="book-author">Siddharth Joshi</p>
+              <p class="book-price">
+                <span class="current-price">₹599</span>
+              </p>
+              <div class="book-actions">
+                <button type="button" class="btn btn-outline btn-details" data-id="10">Details</button>
+                <button type="button" class="btn btn-primary btn-add-cart" data-id="10">Add to Cart</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="book-card" data-id="11" data-category="Self-Help">
+            <figure class="book-cover">
+              <img src="assets/cover-habits-focus.svg" alt="Book cover of Habits of Focus by Neha Kapoor" width="300" height="420">
+              <span class="discount-badge">18% OFF</span>
+            </figure>
+            <div class="book-info">
+              <p class="book-category">Self-Help</p>
+              <h3 class="book-title">Habits of Focus</h3>
+              <p class="book-author">Neha Kapoor</p>
+              <p class="book-price">
+                <span class="current-price">₹329</span>
+                <del class="original-price">₹399</del>
+              </p>
+              <div class="book-actions">
+                <button type="button" class="btn btn-outline btn-details" data-id="11">Details</button>
+                <button type="button" class="btn btn-primary btn-add-cart" data-id="11">Add to Cart</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="book-card" data-id="12" data-category="Science & Education">
+            <figure class="book-cover">
+              <img src="assets/cover-living-cell.svg" alt="Book cover of The Living Cell by Prof. R. Venkatesh" width="300" height="420">
+              <span class="discount-badge">18% OFF</span>
+            </figure>
+            <div class="book-info">
+              <p class="book-category">Science &amp; Education</p>
+              <h3 class="book-title">The Living Cell</h3>
+              <p class="book-author">Prof. R. Venkatesh</p>
+              <p class="book-price">
+                <span class="current-price">₹699</span>
+                <del class="original-price">₹850</del>
+              </p>
+              <div class="book-actions">
+                <button type="button" class="btn btn-outline btn-details" data-id="12">Details</button>
+                <button type="button" class="btn btn-primary btn-add-cart" data-id="12">Add to Cart</button>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- About BookNest Section -->
+    <section id="about" class="about section-block" aria-labelledby="about-heading">
+      <div class="container about-grid">
+        <div class="about-story">
+          <p class="section-eyebrow">Our Story</p>
+          <h2 id="about-heading" class="section-title">About BookNest</h2>
+          <p>
+            Founded with a quiet conviction that great books belong in every home, BookNest is an independent online bookstore dedicated to making reading accessible, unhurried, and deeply enjoyable.
+          </p>
+          <p>
+            Instead of overwhelming you with endless algorithms, our editors handpick editions across literature, technology, science, and personal growth — delivered thoughtfully to your doorstep anywhere in India.
+          </p>
+        </div>
+
+        <div class="about-values">
+          <h3 class="values-title">How We Curate</h3>
+          <ol class="about-pillars">
+            <li>
+              <strong>Thoughtful Selection</strong> — Every title is reviewed by readers and subject specialists before reaching our shelves.
+            </li>
+            <li>
+              <strong>Fair &amp; Accessible Pricing</strong> — Transparent INR pricing with genuine reader discounts and free shipping above ₹999.
+            </li>
+            <li>
+              <strong>Careful Packaging</strong> — Plastic-free, sturdy kraft mailers so your books arrive in pristine condition.
+            </li>
+          </ol>
+        </div>
+      </div>
+    </section>
+
+    <!-- Newsletter Section -->
+    <section id="newsletter" class="newsletter section-block" aria-labelledby="newsletter-heading">
+      <div class="container newsletter-inner">
+        <div class="newsletter-copy">
+          <p class="section-eyebrow">Weekly Dispatch</p>
+          <h2 id="newsletter-heading" class="section-title">A Little Inspiration in Your Inbox.</h2>
+          <p class="newsletter-desc">
+            Receive curated reading lists, author notes, and early access to new arrivals once a week. No noise, ever.
+          </p>
+        </div>
+
+        <form id="newsletter-form" class="newsletter-form" novalidate>
+          <div class="form-group">
+            <label for="newsletter-email" class="visually-hidden">Email Address</label>
+            <input type="email" id="newsletter-email" name="email" placeholder="Enter your email address" autocomplete="email" required>
+            <button type="submit" class="btn btn-primary">Subscribe</button>
+          </div>
+          <p id="newsletter-message" class="form-feedback" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer id="footer" class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <a href="#home" class="brand-logo footer-logo">
+          <span class="brand-name">BookNest</span>
+        </a>
+        <p class="footer-tagline">Find Your Next Chapter.</p>
+        <p class="footer-note">An independent online bookstore celebrating thoughtful reading.</p>
+      </div>
+
+      <nav class="footer-nav" aria-label="Footer Navigation">
+        <h3 class="footer-heading">Explore &amp; Support</h3>
+        <ul class="footer-links">
+          <li><a href="#about">About Us</a></li>
+          <li><a href="#newsletter" data-info="support">Customer Support</a></li>
+          <li><a href="#about" data-info="shipping">Shipping Information</a></li>
+          <li><a href="#footer" data-info="privacy">Privacy Policy</a></li>
+          <li><a href="#footer" data-info="terms">Terms &amp; Conditions</a></li>
+        </ul>
+      </nav>
+
+      <div class="footer-contact">
+        <h3 class="footer-heading">Get in Touch</h3>
+        <p>Email: <a href="mailto:hello@booknest.in">hello@booknest.in</a></p>
+        <p>Hours: Mon – Sat, 9:30 AM – 6:30 PM IST</p>
+        <p>Bengaluru, India</p>
+      </div>
+    </div>
+
+    <div class="container footer-bottom">
+      <p>&copy; 2026 BookNest. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <!-- Shopping Cart Drawer -->
+  <div id="cart-backdrop" class="backdrop" hidden></div>
+  <aside id="cart-drawer" class="cart-drawer" aria-labelledby="cart-heading" aria-hidden="true">
+    <header class="cart-drawer-header">
+      <h2 id="cart-heading">Your Shopping Cart</h2>
+      <button type="button" id="cart-close" class="icon-close-btn" aria-label="Close shopping cart">&times;</button>
+    </header>
+
+    <div class="cart-drawer-body">
+      <div id="cart-empty" class="cart-empty">
+        <p class="cart-empty-title">Your cart is empty.</p>
+        <p class="cart-empty-text">Explore our curated shelves and add a book to begin.</p>
+        <a href="#bestsellers" id="cart-explore-link" class="btn btn-primary">Explore Books</a>
+      </div>
+
+      <ul id="cart-items" class="cart-items" aria-label="Books in your cart"></ul>
+    </div>
+
+    <footer id="cart-summary" class="cart-drawer-footer" hidden>
+      <div class="summary-row">
+        <span>Subtotal</span>
+        <span id="cart-subtotal">₹0</span>
+      </div>
+      <div class="summary-row">
+        <span>Shipping</span>
+        <span id="cart-shipping">₹60</span>
+      </div>
+      <p class="shipping-hint" id="shipping-hint">Free shipping on orders above ₹999.</p>
+      <div class="summary-row summary-total">
+        <span>Grand Total</span>
+        <span id="cart-total">₹0</span>
+      </div>
+      <div class="cart-footer-actions">
+        <button type="button" id="checkout-btn" class="btn btn-primary btn-full">Proceed to Checkout</button>
+        <button type="button" id="clear-cart-btn" class="btn btn-outline btn-full">Clear Cart</button>
+      </div>
+    </footer>
+  </aside>
+
+  <!-- Book Details Modal -->
+  <dialog id="book-modal" class="book-modal" aria-labelledby="modal-title">
+    <article class="modal-content">
+      <button type="button" id="modal-close" class="icon-close-btn modal-close" aria-label="Close book details">&times;</button>
+      <div class="modal-grid">
+        <figure class="modal-cover">
+          <img id="modal-img" src="assets/cover-paper-lanterns.svg" alt="Book cover preview" width="300" height="420">
+        </figure>
+        <div class="modal-details">
+          <p id="modal-category" class="book-category"></p>
+          <h2 id="modal-title" class="modal-title"></h2>
+          <p id="modal-author" class="modal-author"></p>
+          <p id="modal-description" class="modal-description"></p>
+          <ul class="modal-meta">
+            <li><strong>Format:</strong> <span id="modal-format"></span></li>
+            <li><strong>Pages:</strong> <span id="modal-pages"></span></li>
+            <li><strong>Language:</strong> English</li>
+          </ul>
+          <p class="book-price modal-price">
+            <span id="modal-price" class="current-price"></span>
+            <del id="modal-original-price" class="original-price"></del>
+          </p>
+          <button type="button" id="modal-add-cart" class="btn btn-primary">Add to Cart</button>
+        </div>
+      </div>
+    </article>
+  </dialog>
+
+  <!-- Info Policy Modal (for Support, Shipping, Privacy, Terms links) -->
+  <dialog id="info-modal" class="book-modal info-modal" aria-labelledby="info-modal-title">
+    <article class="modal-content">
+      <button type="button" id="info-modal-close" class="icon-close-btn modal-close" aria-label="Close information dialog">&times;</button>
+      <h2 id="info-modal-title" class="modal-title"></h2>
+      <p id="info-modal-body" class="modal-description"></p>
+    </article>
+  </dialog>
+
+  <!-- Live Toast Notification -->
+  <div id="toast" class="toast" role="status" aria-live="polite" hidden></div>
+</body>
+</html>

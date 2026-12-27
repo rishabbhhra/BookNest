@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 420" width="300" height="420" role="img" aria-label="THE MIDNIGHT LEDGER by Rohan Kulkarni">
+  <rect width="300" height="420" fill="#2D2522"/>
+  <rect x="0" y="0" width="12" height="420" fill="#FAF7F2" opacity="0.12"/>
+  <rect x="18" y="18" width="264" height="384" fill="none" stroke="#FAF7F2" stroke-width="0.8" opacity="0.22"/>
+  <text x="36" y="48" font-family="system-ui, -apple-system, sans-serif" font-size="10" font-weight="600" fill="#B85D3B" letter-spacing="2.2">MYSTERY</text>
+  <text x="36" y="92" font-family="Georgia, serif" font-size="23" font-weight="700" fill="#FAF7F2" letter-spacing="0.6">THE</text>
+<text x="36" y="122" font-family="Georgia, serif" font-size="23" font-weight="700" fill="#FAF7F2" letter-spacing="0.6">MIDNIGHT</text>
+<text x="36" y="152" font-family="Georgia, serif" font-size="23" font-weight="700" fill="#FAF7F2" letter-spacing="0.6">LEDGER</text>
+
+  <line x1="50" y1="320" x2="250" y2="190" stroke="#B85D3B" stroke-width="2.5"/><line x1="70" y1="330" x2="250" y2="212" stroke="#FAF7F2" stroke-width="1" opacity="0.35"/><rect x="122" y="230" width="56" height="56" fill="none" stroke="#B85D3B" stroke-width="1.5"/>
+  <line x1="36" y1="352" x2="264" y2="352" stroke="#FAF7F2" stroke-width="0.8" opacity="0.25"/>
+  <text x="36" y="376" font-family="system-ui, -apple-system, sans-serif" font-size="13" font-weight="500" fill="#FAF7F2" opacity="0.88">Rohan Kulkarni</text>
+  <text x="264" y="376" text-anchor="end" font-family="Georgia, serif" font-size="10" font-style="italic" fill="#FAF7F2" opacity="0.5">BookNest</text>
+</svg>
